@@ -33,6 +33,9 @@
 [Responder](https://github.com/SpiderLabs/Responder)
 
 [Bloodhound AD](https://github.com/specterops/bloodhound)
+
+[WADCOMS](https://wadcoms.github.io/)
+* interactive cheat sheet suggesting tools / techniques to try based on level of access
 ### Shell Handlers
 [Penelope](https://github.com/brightio/penelope)
 
@@ -129,3 +132,7 @@ sudo apt install rizin-cutter rz-ghidra
 
 [OSINT 4 All](https://osint4all.com/)
 [Osint4All Dashboard](https://start.me/p/L1rEYQ/osint4all)
+
+## Misc
+[TLDR Bins](https://tldrbins.github.io/)
+* quick command syntax for a variety of different tools / commands
