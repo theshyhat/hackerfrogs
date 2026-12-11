@@ -40,3 +40,36 @@
 * it depicts water flows from two areas, the left-hand pipe area and the right-hand pipe area
 * we need to activate both water flows to activate the water wheel in the area below
 * there are two symbols on the lower-right of the page
+# Page 09 [SOLVED]
+![Page 09](<./images/2026-12-05 13_31_23-Discord Overlay.png>)
+* this page depicts the creatures in the mine area (the pick-axe symbol)
+* the porcupine creatures
+  * will follow the direction of moonlight
+  * will stop and extend their spikes if the player comes too close
+* the mole creatures
+  * will swap from hole to hole when clicked on
+  * they can be user to boost our character up or push them to the side
+  * they will shift from hole to hole unless the hole is already occupied by another mole, in which case they will skip the hole that is occupied
+# Page 10 [UNSOLVED]
+![Page 10](<./images/2026-12-05 13_32_42-Discord Overlay.png>)
+* this page depicts an (currently) undiscovered part of the map, and it implies that the map tags markers are used to unlock certain rooms if the correct market is placed on the map
+* the three element symbols are depicted on the page and they illustrate
+  * the cloud element is associated with a four horizontal bar pattern
+  * the star element is associated with a nine square grid pattern
+  * the earth element is associated with an eight rectangular grid pattern
+  * there is a cycle to the elements, cloud -> earth -> star -> cloud
+# Page 11 [UNSOLVED]
+![Page 11](<./images/2026-12-05 13_33_00-Discord Overlay.png>)
+* this page depicts the dragon of the moon as well as the star element symbol
+* we suspect that this page is part of a larger puzzle involving its page number
+# Page 12 [UNSOLVED]
+![Page 12](<./images/2026-12-05 13_33_33-Discord Overlay.png>)
+* this page depicts a hidden treasure in the right-hand pipe area that is accessible if we push two buttons
+* we can press the left-hand button by bringing a box from a bunch of screens away (on the left)
+# Page 13 [UNSOLVED]
+![Page 13](<./images/2026-12-05 13_34_02-Discord Overlay.png>)
+* this page seems to depict four pages of the journal that correspond with the different elements
+  * the familiar three elements, star, cloud, and earth, as well as a new element (which we suspect represents the player)
+* this page depicts a location that we'll call "the monument"
+* we suspect we need to turn to certain journal pages to activate the puzzle
+  * we currently have the first and third pages
