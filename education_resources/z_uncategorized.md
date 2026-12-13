@@ -57,6 +57,9 @@
 ## Email Enumeration Tools
 [Mx Toolbox](https://mxtoolbox.com)
 
+[UserSearch](https://usersearch.com/)
+* Username, email and phone OSINT with integrated premium data sources. Some username checks need no account; full access requires an account and premium data is paid.
+
 ## Wordlists
 [Weak Pass Dot Com](https://weakpass.com/)
 
