@@ -50,9 +50,9 @@
   * will swap from hole to hole when clicked on
   * they can be user to boost our character up or push them to the side
   * they will shift from hole to hole unless the hole is already occupied by another mole, in which case they will skip the hole that is occupied
-# Page 10 [UNSOLVED]
+# Page 10 [SOLVED]
 ![Page 10](<./images/2026-12-05 13_32_42-Discord Overlay.png>)
-* this page depicts an (currently) undiscovered part of the map, and it implies that the map tags markers are used to unlock certain rooms if the correct market is placed on the map
+* this page depicts an part of the map, and it implies that the map tags markers are used to unlock certain rooms if the correct marker is placed on the map
 * the three element symbols are depicted on the page and they illustrate
   * the cloud element is associated with a four horizontal bar pattern
   * the star element is associated with a nine square grid pattern
@@ -73,3 +73,15 @@
 * this page depicts a location that we'll call "the monument"
 * we suspect we need to turn to certain journal pages to activate the puzzle
   * we currently have the first and third pages
+# Page 14 [SOLVED]
+![Page 14](<./images/2026-12-12 01_28_04-MONOMOON.png>)
+* this page depicts a vital clue for the bunny tower puzzle
+* the tower requires us to interact with specific objects in a certain order
+* but if we don't use the map fast-travel function, we can't interact with all of them in order
+# Page 15 [SOLVED]
+![Page 15](<./images/2026-12-12 01_28_30-MONOMOON.png>)
+* this page depicts the shape of the constellation we need to use to obtain the rabbit fragment of the moon
+* it also depicts the order in which we need to interact with objects to open the door that leads to telescope in the rabbit tower
+# Page 16 [UNSOLVED]
+![Page 16](<./images/2026-12-12 01_29_51-MONOMOON.png>)
+* this page depicts the earth element
