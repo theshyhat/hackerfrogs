@@ -98,6 +98,7 @@ GIT_SSH_COMMAND="ssh -i $(pwd)/../private.key -o IdentitiesOnly=yes" git push --
 curl -X POST -k https://gitoops.local/api/v1/repos/gitCorp/private/pulls -H "Authorization: token 6eceab1137146d06a70fdbd02abf3863186a088e" -H "Content-Type: application/json" -d '{"base": "main", "head": "reverse", "title": "Terraform revshell"}'
 ```
 * the Terraform config file output can be seen at the subdomain on the website, `atlantis.gitoops.local`
+* we need to release the lock on the job (from the atlantis app page) before doing the next step
 * to trigger the Terraform actions, we have to leave a comment on the repo:
 ```
 curl -X POST -k https://gitoops.local/api/v1/repos/gitCorp/private/issues/1/comments -H "Authorization: token 6eceab1137146d06a70fdbd02abf3863186a088e" -H "Content-Type: application/json" -d '{"body": "atlantis apply"}'
