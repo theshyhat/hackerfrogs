@@ -85,3 +85,28 @@
 # Page 16 [UNSOLVED]
 ![Page 16](<./images/2026-12-12 01_29_51-MONOMOON.png>)
 * this page depicts the earth element
+# Page 17 [UNSOLVED]
+![Page 17](<./images/2026-12-20 14_16_08-MONOMOON.png>)
+* this page depicts the throne room in the big building, and we seem to be ascending to another place
+# Page 18 [SOLVED]
+![Page 18](<./images/2026-12-20 14_16_42-MONOMOON.png>)
+* this page depicts the paintings that are depicted in the the big building, and show us the symbols associated with the areas where the paintings teleport us to when used
+# Page 19 [SOLVED]
+![Page 19](<./images/2026-12-20 14_17_08-MONOMOON.png>)
+* this page depicts the creatures that live in the swamp area
+* the frog creature
+  * swallows the moon if it is lit up for more than 2 seconds while in direct line of sight of it
+  * it cannot swallow the moon / releases the moon if there is something standing on its head, such as the player, or a platform
+* the crocodile creature
+  * can be stood upon, like a platform
+  * closes its mouth if exposed to moonlight or after 1 second if the player lands on it while its mouth is open
+  * after closing its mouth, it opens its mouth again if
+    * the moonlight that made it close its mouth is taken away
+    * after 1 second if it closed its mouth due to having something land on it
+  * if the player is standing on the crocodile's mouth when it opens, it will launch the player into the air
+# Page 20 [UNSOLVED]
+![Page 20](<./images/2026-12-20 14_18_58-MONOMOON.png>)
+* this page depicts the a treasure we can obtain in the high mountains area
+# Page 21 [UNSOLVED]
+![Page 21](<./images/2026-12-20 14_19_37-MONOMOON.png>)
+* this page depicts some sort of monster / god that can be awakened(?) by activating 8 conditions
